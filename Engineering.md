@@ -1,6 +1,6 @@
 # Personal software projects
 
-[Md. Arafat Islam](https://github.com/arafatislam41) &nbsp; / &nbsp; [CoreVey X](#corevey-x) · [WaveSense](#wavesense) · [FirstChat Desktop](#firstchat-desktop) · [FirstChat](#firstchat)
+[Md. Arafat Islam](https://github.com/arafatislam41) &nbsp; / &nbsp; [CoreVey X](#corevey-x) · [WaveSense](#wavesense) · [FirstChat Desktop](#firstchat-desktop)
 
 I work in computer hardware, networking and IT support. I program in my spare time. These notes explain a few choices behind my hobby projects. For hardware troubleshooting, see my [field notes](https://github.com/arafatislam41/arafatislam41/blob/main/Field-Notes.md).
 
@@ -95,18 +95,6 @@ foreach ($size in 1000, 10000) {
 ```
 
 </details>
-
-## FirstChat
-
-### Did I reach the first message, or did the page stop loading?
-
-Two search hits can both say “1y” and still be months apart. The extension [parses full message dates](https://github.com/arafatislam41/FirstChat/blob/ac8afe91bf14f18e2d1c20d7b273dfa1a43d9150/first.js#L27-L36), ranks dated candidates and [checks the chosen result again](https://github.com/arafatislam41/FirstChat/blob/ac8afe91bf14f18e2d1c20d7b273dfa1a43d9150/first.js#L150-L176) before scrolling toward older messages.
-
-At the top of the visible transcript, it checks that loading has stopped, a dated message is visible and the conversation header is present. The timestamp must stay consistent through repeated checks. If the page stays idle without those signals, the extension tells the user it could not confirm the start.
-
-Even a confirmed result describes the history available in that browser. Earlier messages may be unavailable.
-
-[Header checks and stop conditions](https://github.com/arafatislam41/FirstChat/blob/ac8afe91bf14f18e2d1c20d7b273dfa1a43d9150/first.js#L177-L221) · [বাংলায় নির্দেশিকা](https://github.com/arafatislam41/FirstChat/blob/main/README.txt)
 
 ---
 
