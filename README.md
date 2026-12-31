@@ -1,20 +1,24 @@
 [![Md. Arafat Islam — Software engineering. C#, .NET, JavaScript and Python. The curves show 32 simulated WaveSense channels.](signal.svg)](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#wavesense)
 
-I build tools that help people understand their hardware and data. The problems I enjoy most show up when a drive changes slots, a signal drifts or a page stops loading.
+I build desktop apps, browser extensions and tools for exploring WiFi signals. I’m especially interested in how software handles incomplete data, from missing sensor readings to interrupted scans.
 
 ## Selected work
 
-**[CoreVey X](https://github.com/arafatislam41/CoreVey-X)** &nbsp; · &nbsp; C# / .NET 10 / WPF  
-A Windows diagnostics app with live sensor charts, drive history and driver inventory in English and বাংলা. [How I keep a drive’s history intact when Windows renumbers it →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#corevey-x)
+**[CoreVey X](https://github.com/arafatislam41/CoreVey-X)** &nbsp; `C#` `.NET 10` `WPF`  
+Windows diagnostics with live sensor charts and a health history for each physical drive.  
+[Tracking the same SSD after Windows renumbers it →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#corevey-x)
 
-**[WaveSense](https://github.com/arafatislam41/WaveSense)** &nbsp; · &nbsp; JavaScript / C / ESP32-S3  
-An offline lab for replaying WiFi signals. In 12 simulations, the noise filter raised the motion detector’s mean F1 score from **0.715 to 0.915**. [See where the detector still makes mistakes →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#wavesense)
+**[WaveSense](https://github.com/arafatislam41/WaveSense)** &nbsp; `JavaScript` `C` `ESP32-S3`  
+In 12 WiFi motion simulations, the noise filter raised mean F1 from **0.715 to 0.915**.  
+[Comparing motion predictions with simulated walking intervals →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#wavesense)
 
-**[FirstChat Desktop](https://github.com/arafatislam41/FirstChat-Desktop)** &nbsp; · &nbsp; C# / WebView2 / SQLite  
-This Windows app counts accessible Messenger messages and resumes interrupted scans. Checking for new rows sooner cut median time by **27%** in synthetic replays of 10,000 messages. [Inspect the benchmark and its slowest run →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#firstchat-desktop)
+**[FirstChat Desktop](https://github.com/arafatislam41/FirstChat-Desktop)** &nbsp; `C#` `WebView2` `SQLite`  
+Earlier checks for loaded messages cut median scan time by **27%** in synthetic replays of 10,000 messages.  
+[Reviewing 120 runs, including a 47-minute outlier →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#firstchat-desktop)
 
-**[FirstChat](https://github.com/arafatislam41/FirstChat)** &nbsp; · &nbsp; JavaScript / Chrome Manifest V3  
-A Chrome extension that searches for older messages using Bengali and English greetings. [How it distinguishes the start of a chat from a stalled page →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#firstchat)
+**[FirstChat](https://github.com/arafatislam41/FirstChat)** &nbsp; `JavaScript` `Chrome Manifest V3`  
+A Chrome extension that finds older Messenger messages using Bengali and English greetings.  
+[Distinguishing the start of a chat from a stalled page →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#firstchat)
 
 ---
 
