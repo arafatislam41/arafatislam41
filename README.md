@@ -1,27 +1,32 @@
-[![Md. Arafat Islam — Software engineering. C#, .NET, JavaScript and Python. The curves show 32 simulated WaveSense channels.](signal.svg)](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#wavesense)
+[![Md. Arafat Islam — Computer hardware, PC diagnostics, networking and IT support](signal.svg)](https://github.com/arafatislam41/arafatislam41/blob/main/Field-Notes.md)
 
-I build desktop apps, browser extensions and tools for exploring WiFi signals. I’m especially interested in how software handles incomplete data, from missing sensor readings to interrupted scans.
+**Computer hardware is my main field.** I work on desktops, laptops and network connectivity. I enjoy tracing a problem from the first symptom to the part, cable or setting that explains it.
 
-## Selected work
+## Hardware, networking & IT support
 
-**[CoreVey X](https://github.com/arafatislam41/CoreVey-X)** &nbsp; `C#` `.NET 10` `WPF`  
-Windows diagnostics with live sensor charts and a health history for each physical drive.  
-[Tracking the same SSD after Windows renumbers it →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#corevey-x)
+**PC hardware**  
+Desktop and laptop troubleshooting, component checks, SSD and HDD health, and temperature monitoring.  
+[How I assess a drive after a SMART warning →](https://github.com/arafatislam41/arafatislam41/blob/main/Field-Notes.md#drive-health)
 
-**[WaveSense](https://github.com/arafatislam41/WaveSense)** &nbsp; `JavaScript` `C` `ESP32-S3`  
-In 12 WiFi motion simulations, the noise filter raised mean F1 from **0.715 to 0.915**.  
-[Comparing motion predictions with simulated walking intervals →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#wavesense)
+**Networking**  
+Ethernet links, routers, Wi-Fi coverage and connectivity issues.  
+[How I isolate a 100 Mbps link on a gigabit network →](https://github.com/arafatislam41/arafatislam41/blob/main/Field-Notes.md#ethernet)
 
-**[FirstChat Desktop](https://github.com/arafatislam41/FirstChat-Desktop)** &nbsp; `C#` `WebView2` `SQLite`  
-Earlier checks for loaded messages cut median scan time by **27%** in synthetic replays of 10,000 messages.  
-[Reviewing 120 runs, including a 47-minute outlier →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#firstchat-desktop)
+**IT support**  
+Windows setup, device drivers, user support and checks after a repair.  
+[What goes into a useful support handover →](https://github.com/arafatislam41/arafatislam41/blob/main/Field-Notes.md#support-handover)
 
-**[FirstChat](https://github.com/arafatislam41/FirstChat)** &nbsp; `JavaScript` `Chrome Manifest V3`  
-A Chrome extension that finds older Messenger messages using Bengali and English greetings.  
-[Distinguishing the start of a chat from a stalled page →](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md#firstchat)
+## Projects I build in my spare time
 
----
+Programming is a hobby. I use it to build tools for the hardware and network questions I come across.
 
-**Utilities** &nbsp; [File Organizer](https://github.com/arafatislam41/arafat-file-organizer) · [PC Health](https://github.com/arafatislam41/arafat-pc-health) · [ShutDown](https://github.com/arafatislam41/ShutDown)
+| Project | What I use it for |
+| --- | --- |
+| [CoreVey X](https://github.com/arafatislam41/CoreVey-X) | Check sensor readings, storage health and Windows driver inventory. |
+| [Network Device Scanner](https://github.com/arafatislam41/network-device-scanner) | Keep a device inventory on my own LAN. |
+| [PC Health](https://github.com/arafatislam41/arafat-pc-health) | Save a snapshot of Windows performance and battery readings. |
+| [WaveSense](https://github.com/arafatislam41/WaveSense) | Explore how movement changes a WiFi signal using recorded data. |
+
+[Software project notes](https://github.com/arafatislam41/arafatislam41/blob/main/Engineering.md) · [FirstChat](https://github.com/arafatislam41/FirstChat) · [FirstChat Desktop](https://github.com/arafatislam41/FirstChat-Desktop) · [More projects](https://github.com/arafatislam41?tab=repositories)
 
 **বাংলায় গাইড** &nbsp; [WiFi সিমুলেশন](https://github.com/arafatislam41/WaveSense/blob/main/docs/guide-bn.md) · [FirstChat Desktop](https://github.com/arafatislam41/FirstChat-Desktop/blob/main/README.bn.md) · [Chrome এক্সটেনশন](https://github.com/arafatislam41/FirstChat/blob/main/README.txt)

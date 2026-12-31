@@ -1,6 +1,8 @@
-# Engineering notes
+# Personal software projects
 
 [Md. Arafat Islam](https://github.com/arafatislam41) &nbsp; / &nbsp; [CoreVey X](#corevey-x) · [WaveSense](#wavesense) · [FirstChat Desktop](#firstchat-desktop) · [FirstChat](#firstchat)
+
+I work in computer hardware, networking and IT support. I program in my spare time. These notes explain a few choices behind my hobby projects. For hardware troubleshooting, see my [field notes](https://github.com/arafatislam41/arafatislam41/blob/main/Field-Notes.md).
 
 ## CoreVey X
 
@@ -108,4 +110,4 @@ Even a confirmed result describes the history available in that browser. Earlier
 
 ---
 
-[Back to my profile](https://github.com/arafatislam41) &nbsp; · &nbsp; The profile header uses 32 centered, phase-ordered traces from the [WaveSense walking simulator](https://github.com/arafatislam41/WaveSense/blob/5a2aa6920ea9756a22106815d451fa77fe3a48fa/src/engine.js#L25-L46) with random noise turned off.
+[Back to my profile](https://github.com/arafatislam41) · [Hardware and networking field notes](https://github.com/arafatislam41/arafatislam41/blob/main/Field-Notes.md)
