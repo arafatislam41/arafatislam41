@@ -1,4 +1,4 @@
-[![Md. Arafat Islam — Computer hardware, PC diagnostics, networking and IT support](signal.svg)](https://github.com/arafatislam41/arafatislam41/blob/main/Field-Notes.md)
+[![Md. Arafat Islam — Computer hardware, PC diagnostics, networking and IT support](https://raw.githubusercontent.com/arafatislam41/arafatislam41/ef621ed785f9a06715aaa982324cdfa01ee5fefd/signal.svg)](https://github.com/arafatislam41/arafatislam41/blob/main/Field-Notes.md)
 
 **Computer hardware is my main field.** I work on desktops, laptops and network connectivity. I enjoy tracing a problem from the first symptom to the part, cable or setting that explains it.
 
